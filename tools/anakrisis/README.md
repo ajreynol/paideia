@@ -182,8 +182,7 @@ only on what it recorded at review time — shas and delta in the block, sealed.
 The rhyme with δοκιμασία, the scrutiny before office, is a rhyme and not an
 argument, and it does not make this a project about proofs. **κρίσις** — the
 judgement — was the alternative, and is wrong for the reason it is tempting:
-nothing here produces one. The authority on names is kanon's
-[glossary][glossary].
+nothing here produces one.
 
 ## Status
 
@@ -209,7 +208,8 @@ before any case, and one instrument is wired with no second one tried.
 
 **Footing:** `unadvertised-child` — paideia's front page does not name this
 project, because it has not yet produced a result anybody should rely on;
-`tools/` is how it is found.
+`tools/` is how it is found. Like paideia, it is not an official part of
+the Eunoia ecosystem.
 
 **How it ends:** a person picks one of three — it graduates into its own
 repository, it is folded into paideia, or it is retired in place with a line
@@ -226,4 +226,3 @@ saying what was learned. Going quiet is not one of them.
 [learned]: https://github.com/ajreynol/dokimasia/blob/main/dokimasia_analyzer/README.md#what-a-run-learned-about-itself
 [cvc5-sa]: https://github.com/cvc5/cvc5/blob/main/.github/workflows/static_analysis.yml
 [policy]: https://github.com/ajreynol/kanon/blob/main/docs/policy.md
-[glossary]: https://github.com/ajreynol/kanon/blob/main/docs/glossary.md

@@ -9,11 +9,7 @@ to a person and is short on purpose; the depth is in the pages it points at.
 
 1. Read [`../README.md`](../README.md). It is the only entry point, and every
    other page here assumes it.
-2. Read the shared repository policy this tree is arranged by —
-   [kanon's `docs/policy.md`](https://github.com/ajreynol/kanon/blob/main/docs/policy.md)
-   — and the vision it is argued from,
-   [`docs/vision.md`](https://github.com/ajreynol/kanon/blob/main/docs/vision.md).
-   Neither is ours and neither is restated here.
+2. Know that this tree is **not** an official part of the Eunoia ecosystem.
 3. Read [`discussion.md`](discussion.md) for what is currently being said to
    another tool and what it is waiting on.
 4. For work on the bootcamp artifact, read the
@@ -80,40 +76,15 @@ Not an agent's, on any prompt:
 
 ## What is owed elsewhere, and what is open
 
-**Nothing is owed to another repository at present.** The front page carries
-the membership declaration and
-[`.github/workflows/anoieu.yml`](../.github/workflows/anoieu.yml) runs the
-shared policy check on every push, so the mechanical half of the footing is
-decided here on every commit. kanon's
-[`ecosystem.json`](https://github.com/ajreynol/kanon/blob/main/scripts/ecosystem/ecosystem.json)
-records one footing per tool and is kanon's file, not ours; read on 2026-09-21,
-its row for paideia records `member` on a reading taken after the declaration
-was written. **Whether that row moves is theirs and is not something this
-repository argues for** — a repository pressing its own standing is the one
-shape the gate in [`discussion.md`](discussion.md) says must stop. The notice
-that an earlier reading had gone stale was `D3` there; it asked for nothing, the
-pages it named were rewritten, and it is gone from that file.
-
-**The register has the name and both child projects.** kanon's
-[`docs/glossary.md`](https://github.com/ajreynol/kanon/blob/main/docs/glossary.md)
-is the authoritative name register; read on 2026-09-21 it defines *paideia*,
-records this repository as a member, and names anakrisis and empeiria under it,
-with charter links into this tree. Nothing is owed there. Correcting somebody
-else's register is their edit and never ours.
-
-**What no check settles, here or anywhere.** A member is checked for declaring
-and for the form of its tree, and nothing more. The other half — that a member
-shares the approach the shared vision argues for — is a judgement, and the
-vision may never acquire a checker. Nobody's tick says this repository is
-worth having.
+**Nothing is owed to another repository at present.** This repository is not
+an official member of the Eunoia ecosystem and does not argue for its own
+standing — a repository pressing its own standing is the one shape the gate in
+[`discussion.md`](discussion.md) says must stop.
 
 ## What is deliberately not here
 
-- **No CI beyond the policy check.** `.github/workflows/anoieu.yml` is the whole
-  of it: it calls anoieu's shared workflow at `main` against policy contract 1,
-  so there is no checker commit pinned here and nothing to bump. Nothing builds,
-  nothing is installed, and no child project runs there. Adding any further
-  runner to this tree is outward-facing and yours.
+- **No CI.** Nothing builds, nothing is installed, and no child project runs on push.
+  Adding a runner to this tree is outward-facing and yours.
 - **No `tests/`, `deps/` or `prompts/`.** `scripts/` holds
   [`check_guide.py`](../scripts/check_guide.py), which checks written-guide
   links, indexing and source paths on request — it generates nothing and does

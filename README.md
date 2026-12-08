@@ -87,7 +87,7 @@ the baseline record gives its commands and limits.
 | *Is this cvc5's documentation?* | No. cvc5 keeps its own, and has not asked for this one. Where the two disagree, cvc5's source is right |
 | *Where is the guide?* | [Start here](bootcamp/README.md); the [coverage table](bootcamp/bootcamp-coverage.md) maps every bootcamp topic to a chapter |
 | *Who decides whether a cvc5 proof can be trusted?* | Not this repository. That is the Eunoia ecosystem's subject, and its tools do it |
-| *Where is the shared repository policy this tree is arranged by?* | [kanon's `docs/policy.md`](https://github.com/ajreynol/kanon/blob/main/docs/policy.md), and the name register beside it is [`docs/glossary.md`](https://github.com/ajreynol/kanon/blob/main/docs/glossary.md) |
+| *Is this an official part of the Eunoia ecosystem?* | No; see [Where it sits](#where-it-sits) |
 
 ## The name
 
@@ -105,34 +105,15 @@ part that does apply: παιδεία is the word for how a newcomer is brought i
 practice by the people already inside it, and that is the transaction this
 repository is trying to write down. The name stands.
 
-**It is in the register, and that entry is the authority rather than this
-one.** The ecosystem's authoritative name register is kanon's
-[`docs/glossary.md`](https://github.com/ajreynol/kanon/blob/main/docs/glossary.md),
-kept by the president of eo, who is the one who records what a name means and
-where the meaning came from; as read on 2026-09-21 it defines *paideia*, records
-this repository as a member, and names the two child projects under it. The two
-paragraphs above are this repository's own account of why the word fits, written
-so somebody can disagree with it, and they do not speak for the register.
+The two paragraphs above are this repository's own account of why the word
+fits.
 
 ## Where it sits
 
-paideia is a **member** of the Eunoia ecosystem: it declares membership at the
-top of the maintenance note below, and that ecosystem's policy check runs here
-on every push. Membership is a claim about the form of this tree and nothing
-more — it says nothing about cvc5, which keeps its own documentation, and
-nothing about whether a proof can be trusted. The ecosystem records one footing
-per tool in
-[`ecosystem.json`](https://github.com/ajreynol/kanon/blob/main/scripts/ecosystem/ecosystem.json),
-which is kanon's file to write and not ours; as read on 2026-09-21 its row for
-paideia records `member`, on a reading of this tree taken after the declaration
-was written. Nothing is owed there, and nothing here argued for it: what that
-register says about this repository was theirs to decide.
+**paideia is not an official part of the Eunoia ecosystem**, and neither are
+its child projects. Nothing here speaks for the ecosystem.
 
 ## How this repository is maintained
-
-This repository is part of the **Eunoia ecosystem** and follows its shared
-repository policy, kept by [kanon](https://github.com/ajreynol/kanon) in
-[`docs/policy.md`](https://github.com/ajreynol/kanon/blob/main/docs/policy.md).
 
 **Written by AI agents, under light human supervision.** A human directs the
 work, reads what is published and decides what is filed; nobody vets the
@@ -148,10 +129,4 @@ repository it is about. The supervision is of what is *written*, which is the
 scope of that review, and the program that runs on every push checks the form of
 this tree rather than any claim made in it.
 
-**Which check runs, and what can move under it.**
-[`.github/workflows/anoieu.yml`](.github/workflows/anoieu.yml) calls anoieu's
-shared workflow at `main` and names the **policy contract** it is checked
-against — version 1 — rather than pinning a checker commit. That contract fixes
-the obligations and leaves the implementation free to change, so this build can
-go red with nothing committed here; when it does, a violation already in the
-tree has started being reported, and a new requirement has not arrived.
+**No check runs on push.**

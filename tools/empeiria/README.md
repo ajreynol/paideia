@@ -140,8 +140,7 @@ learns from cases, and what it learns is how to *do* the next one.
 *mathesis*, learning by instruction, was the other candidate and is wrong twice
 over: nobody is teaching this project a rule, and *mathesis* is knowing rather
 than doing. If a written rule would have worked all along, the name is wrong and
-that is itself the finding. The authority on names is kanon's
-[glossary][glossary].
+that is itself the finding.
 
 ## Status
 
@@ -171,7 +170,8 @@ citations drift.
 
 **Footing:** `unadvertised-child` — paideia's front page does not name this
 project, because it has not yet produced a result anybody should rely on;
-`tools/` is how it is found.
+`tools/` is how it is found. Like paideia, it is not an official part of
+the Eunoia ecosystem.
 
 **How it ends:** a person picks one of three — it graduates into its own
 repository, it is folded into paideia, or it is retired in place with a line
@@ -183,4 +183,3 @@ saying what was learned. Going quiet is not one of them.
 [bar]: https://github.com/ajreynol/dokimasia/blob/main/dokimasia_analyzer/README.md#the-bar
 [episodes]: https://github.com/ajreynol/dokimasia/blob/main/docs/experience.md
 [policy]: https://github.com/ajreynol/kanon/blob/main/docs/policy.md
-[glossary]: https://github.com/ajreynol/kanon/blob/main/docs/glossary.md
